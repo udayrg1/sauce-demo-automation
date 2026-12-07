@@ -3,7 +3,9 @@
 I worked on this project refering https://www.youtube.com/@DevelopwithAakash youtube channel
 Video link: https://www.youtube.com/watch?v=bP3M7vCGT4g&t=741s
 
-Note: Actual video contains Java Script based project but I converted this into TypeScript based
+Note: 
+1. Actual video contains Java Script based project but I converted this into TypeScript based
+**2. All credits goes to @DevelopwithAakash youtube channel**
 
 ## 1. Project Overview
 
