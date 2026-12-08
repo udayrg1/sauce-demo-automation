@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/loginpage';
+import { LoginPage } from '../pages/1_loginpage';
 import { users } from '../data/users';
 import { testdata } from '../data/constant';
 

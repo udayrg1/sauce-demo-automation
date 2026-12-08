@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/loginpage';
-import { InventoryPage } from '../pages/inventorypage';
-import { CartPage } from '../pages/cartpage';
-import { CheckoutPage } from '../pages/checkoutpage';
+import { LoginPage } from '../pages/1_loginpage';
+import { InventoryPage } from '../pages/2_inventorypage';
+import { CartPage } from '../pages/3_cartpage';
+import { CheckoutPage } from '../pages/4_checkoutpage';
 import { users } from '../data/users';
 import { testdata } from '../data/constant';
 

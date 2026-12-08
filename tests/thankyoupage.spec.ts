@@ -1,10 +1,10 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/loginpage';
-import { InventoryPage } from '../pages/inventorypage';
-import { CartPage } from '../pages/cartpage';
-import { CheckoutPage } from '../pages/checkoutpage';
-import { PaymentPage } from '../pages/paymentpage';
-import { ThankyouPage } from '../pages/thankyoupage';
+import { LoginPage } from '../pages/1_loginpage';
+import { InventoryPage } from '../pages/2_inventorypage';
+import { CartPage } from '../pages/3_cartpage';
+import { CheckoutPage } from '../pages/4_checkoutpage';
+import { PaymentPage } from '../pages/5_paymentpage';
+import { ThankyouPage } from '../pages/6_thankyoupage';
 import { users } from '../data/users';
 import { testdata } from '../data/constant';
 
